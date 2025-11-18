@@ -1,0 +1,22 @@
+{
+  "name": "Alice",
+  "age": 28,
+  "email": "alice@example.com",
+  "isActive": true,
+  "roles": ["admin", "editor", "user"],
+  "address": {
+    "street": "123 Main St",
+    "city": "Wonderland",
+    "zip": "12345"
+  },
+  "projects": [
+    {
+      "name": "SerializationExample",
+      "status": "completed"
+    },
+    {
+      "name": "JSONParser",
+      "status": "in-progress"
+    }
+  ]
+}
